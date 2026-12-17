@@ -17,14 +17,14 @@ export default function Footer() {
         </div>
         <div>
           <h4>Organisasi</h4>
-          <a href="#tentang">Tentang Kami</a>
+          <a href="/#tentang">Tentang Kami</a>
           <a href="#">Susunan Pengurus</a>
-          <a href="#program">8 Pokok Pikiran</a>
+          <a href="/#program">8 Pokok Pikiran</a>
           <a href="#">PAC &amp; Majelis Taklim</a>
         </div>
         <div>
           <h4>Layanan</h4>
-          <a href="#jadwal">Jadwal Salat</a>
+          <a href="/#jadwal">Jadwal Salat</a>
           <a href="#">Hitung Zakat</a>
           <a href="#">Kirim Berita</a>
           <a href="#">Kebijakan Privasi</a>

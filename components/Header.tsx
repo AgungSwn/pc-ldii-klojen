@@ -33,7 +33,7 @@ export default function Header() {
         <div className="container topbar__inner">
           <span>{tgl || "\u00a0"}</span>
           <div className="topbar__links">
-            <a href="#jadwal">Jadwal Salat</a>
+            <a href="/#jadwal">Jadwal Salat</a>
             <a href="#">Hitung Zakat</a>
             <a href="#">Kirim Berita</a>
             <span className="topbar__sosmed">
