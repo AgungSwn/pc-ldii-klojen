@@ -1,0 +1,163 @@
+export type Berita = {
+  slug: string;
+  judul: string;
+  ringkasan: string;
+  kategori: string;
+  tanggal: string;
+  penulis: string;
+  tema: number; // indeks warna sampul
+};
+
+export const SITE = {
+  nama: "PC LDII Klojen",
+  judul: "PC LDII Klojen Kota Malang",
+  kepanjangan: "Pimpinan Cabang Lembaga Dakwah Islam Indonesia Kecamatan Klojen",
+  alamat: "Kecamatan Klojen, Kota Malang, Jawa Timur",
+  telepon: "(0341) 000-000",
+  email: "sekretariat@ldiiklojen.or.id",
+};
+
+export const MENU = [
+  { label: "Beranda", href: "/" },
+  {
+    label: "Organisasi",
+    href: "#",
+    anak: [
+      { label: "Tentang PC LDII Klojen", href: "#tentang" },
+      { label: "Visi & Misi", href: "#tentang" },
+      { label: "Susunan Pengurus", href: "#" },
+      { label: "8 Pokok Pikiran LDII", href: "#program" },
+      { label: "PAC & Majelis Taklim", href: "#" },
+      { label: "Kontak", href: "#kontak" },
+    ],
+  },
+  {
+    label: "Rubrik",
+    href: "#",
+    anak: [
+      { label: "Kegiatan", href: "#berita" },
+      { label: "Pendidikan", href: "#berita" },
+      { label: "Kesehatan", href: "#berita" },
+      { label: "Nasehat", href: "#berita" },
+      { label: "Opini", href: "#berita" },
+      { label: "Seputar LDII", href: "#berita" },
+    ],
+  },
+  { label: "Agenda", href: "#agenda" },
+  { label: "Galeri", href: "#galeri" },
+  {
+    label: "Layanan",
+    href: "#",
+    anak: [
+      { label: "Jadwal Salat", href: "#jadwal" },
+      { label: "Hitung Zakat", href: "#" },
+      { label: "Kirim Berita", href: "#" },
+    ],
+  },
+];
+
+export const BERITA: Berita[] = [
+  {
+    slug: "pengajian-akbar-akhir-tahun",
+    judul: "Pengajian Akbar Akhir Tahun PC LDII Klojen Teguhkan Ukhuwah Warga Kota Malang",
+    ringkasan:
+      "Ratusan jamaah dari seluruh PAC se-Kecamatan Klojen hadir dalam pengajian akbar yang mengangkat tema penguatan karakter luhur generasi penerus.",
+    kategori: "Kegiatan",
+    tanggal: "16 Desember 2026",
+    penulis: "Admin",
+    tema: 0,
+  },
+  {
+    slug: "generasi-profesional-religius",
+    judul: "Membina Generasi Profesional Religius Melalui Pendidikan Karakter",
+    ringkasan:
+      "Program pembinaan remaja PC LDII Klojen fokus pada 29 karakter luhur: alim-faqih, berakhlakul karimah, dan mandiri.",
+    kategori: "Pendidikan",
+    tanggal: "14 Desember 2026",
+    penulis: "Biro Pendidikan",
+    tema: 1,
+  },
+  {
+    slug: "kerja-bakti-lingkungan",
+    judul: "Warga LDII Klojen Gelar Kerja Bakti dan Tanam Pohon di Bantaran Sungai Brantas",
+    ringkasan:
+      "Sebagai wujud kepedulian lingkungan, warga bersama pemerintah kelurahan melakukan penghijauan dan pembersihan sampah.",
+    kategori: "Lingkungan",
+    tanggal: "12 Desember 2026",
+    penulis: "Admin",
+    tema: 2,
+  },
+  {
+    slug: "cek-kesehatan-gratis",
+    judul: "Layanan Cek Kesehatan Gratis untuk Lansia di Masjid Wilayah Klojen",
+    ringkasan:
+      "Bekerja sama dengan tenaga medis warga LDII, pemeriksaan tensi, gula darah, dan konsultasi gizi digelar setiap bulan.",
+    kategori: "Kesehatan",
+    tanggal: "10 Desember 2026",
+    penulis: "Biro Kesehatan",
+    tema: 3,
+  },
+  {
+    slug: "silaturahim-forkopimcam",
+    judul: "Silaturahim PC LDII Klojen dengan Forkopimcam Bahas Kamtibmas Jelang Tahun Baru",
+    ringkasan:
+      "Pengurus PC LDII Klojen menyampaikan komitmen mendukung program pemerintah kecamatan dalam menjaga kerukunan.",
+    kategori: "Organisasi",
+    tanggal: "8 Desember 2026",
+    penulis: "Humas",
+    tema: 4,
+  },
+  {
+    slug: "pelatihan-umkm-digital",
+    judul: "Pelatihan UMKM Digital: Warga Belajar Pemasaran Online dan Pembukuan Sederhana",
+    ringkasan:
+      "Biro Ekonomi menggelar pelatihan agar pelaku usaha warga mampu bersaing di era digital dengan prinsip jujur dan amanah.",
+    kategori: "Ekonomi",
+    tanggal: "5 Desember 2026",
+    penulis: "Biro Ekonomi",
+    tema: 5,
+  },
+  {
+    slug: "nasehat-amanah",
+    judul: "Nasehat: Menjaga Amanah sebagai Pondasi Kehidupan Bermasyarakat",
+    ringkasan:
+      "Amanah bukan hanya soal titipan harta, tetapi juga waktu, jabatan, dan kepercayaan yang diberikan orang lain kepada kita.",
+    kategori: "Nasehat",
+    tanggal: "3 Desember 2026",
+    penulis: "Dewan Penasehat",
+    tema: 1,
+  },
+];
+
+export const TERPOPULER = [
+  "Jadwal Pengajian Rutin PAC se-Kecamatan Klojen Bulan Januari 2027",
+  "Tips Menjaga Kesehatan Mental Remaja di Era Media Sosial",
+  "Panduan Hitung Zakat Penghasilan Sesuai Nisab Terbaru",
+  "Kisah Inspiratif Generus Klojen Juara Olimpiade Sains",
+  "Lomba Cerdas Cermat Al-Qur'an Antar PAC Resmi Dibuka",
+];
+
+export const AGENDA = [
+  { tgl: "21", bln: "Des", judul: "Pengajian Gabungan PAC", tempat: "Masjid Baitul Makmur", jam: "19.30 WIB" },
+  { tgl: "27", bln: "Des", judul: "Musyawarah Pengurus PC", tempat: "Sekretariat PC LDII Klojen", jam: "09.00 WIB" },
+  { tgl: "03", bln: "Jan", judul: "Senam Sehat & Bazar UMKM", tempat: "Alun-Alun Merdeka Malang", jam: "06.00 WIB" },
+  { tgl: "10", bln: "Jan", judul: "Pembinaan Remaja & Generus", tempat: "Gedung Serbaguna Klojen", jam: "13.00 WIB" },
+];
+
+export const PROGRAM = [
+  { ikon: "kebangsaan", judul: "Wawasan Kebangsaan", isi: "Memperkokoh NKRI, Pancasila, dan cinta tanah air." },
+  { ikon: "dakwah", judul: "Dakwah & Keagamaan", isi: "Pengajian rutin dan pembinaan akhlakul karimah." },
+  { ikon: "pendidikan", judul: "Pendidikan Karakter", isi: "Membentuk generasi profesional religius." },
+  { ikon: "ekonomi", judul: "Ekonomi Syariah", isi: "Pemberdayaan UMKM warga yang jujur dan amanah." },
+  { ikon: "kesehatan", judul: "Kesehatan & Herbal", isi: "Layanan kesehatan dan gaya hidup sehat." },
+  { ikon: "lingkungan", judul: "Lingkungan Hidup", isi: "Penghijauan dan kepedulian terhadap alam." },
+  { ikon: "teknologi", judul: "Teknologi Digital", isi: "Literasi digital dan pemanfaatan IT." },
+  { ikon: "energi", judul: "Ketahanan Pangan", isi: "Kemandirian pangan dan energi terbarukan." },
+];
+
+export const STATISTIK = [
+  { angka: "12", label: "PAC / Kelurahan" },
+  { angka: "25+", label: "Masjid & Musala" },
+  { angka: "40+", label: "Majelis Taklim" },
+  { angka: "3.000+", label: "Jamaah & Warga" },
+];
