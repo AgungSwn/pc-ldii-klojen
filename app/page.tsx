@@ -3,15 +3,21 @@ import HeroSlider from "@/components/HeroSlider";
 import JadwalSalat from "@/components/JadwalSalat";
 import Footer from "@/components/Footer";
 import Ikon from "@/components/Ikon";
-import { getBerita } from "@/lib/db";
-import { AGENDA, PROGRAM, STATISTIK, TERPOPULER } from "@/lib/data";
+import { getAgenda, getBerita, getGaleri, getPengaturan } from "@/lib/db";
+import { PROGRAM, STATISTIK } from "@/lib/data";
+import { idYoutube, sampul } from "@/lib/sampul";
 
 export const revalidate = 300;
 
 export default async function Beranda() {
-  const berita = await getBerita();
+  const [berita, agenda, galeri, atur, populer] = await Promise.all([
+    getBerita(7), getAgenda(4), getGaleri(3), getPengaturan(), getBerita(12),
+  ]);
   const utama = berita.slice(0, 4);
   const lainnya = berita.slice(1, 6);
+  const lama = populer.slice(6, 11);
+  const terpopuler = lama.length >= 3 ? lama : populer.slice(0, 5);
+  const video = idYoutube(atur.video_url);
 
   return (
     <>
@@ -23,7 +29,7 @@ export default async function Beranda() {
           <div className="ticker__track">
             <div className="ticker__move">
               {[...berita, ...berita].map((b, k) => (
-                <a key={k} href={`#${b.slug}`}>{b.judul}</a>
+                <a key={k} href={`/berita/${b.slug}`}>{b.judul}</a>
               ))}
             </div>
           </div>
@@ -32,10 +38,12 @@ export default async function Beranda() {
 
       <main>
         <section className="container hero">
-          <HeroSlider items={utama} />
+          {utama.length ? <HeroSlider items={utama} /> : <div className="slider cover-0"><div className="slide__pattern" /></div>}
           <div className="hero__side">
-            {berita.slice(4, 7).map((b) => (
-              <a key={b.slug} href={`#${b.slug}`} className={`mini cover-${b.tema % 6}`}>
+            {berita.slice(4, 7).map((b) => {
+              const c = sampul(b);
+              return (
+              <a key={b.slug} href={`/berita/${b.slug}`} className={`mini ${c.className}`} style={c.style}>
                 <div className="slide__pattern" />
                 <div className="mini__body">
                   <span className="badge">{b.kategori}</span>
@@ -43,7 +51,8 @@ export default async function Beranda() {
                   <span className="meta meta--light">{b.tanggal}</span>
                 </div>
               </a>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -65,32 +74,36 @@ export default async function Beranda() {
           <div>
             <div className="sec-head">
               <h2>Berita &amp; Kegiatan</h2>
-              <a href="#">Lihat semua →</a>
+              <a href="/berita">Lihat semua →</a>
             </div>
             <div className="news-grid">
-              {lainnya.map((b, k) => (
+              {lainnya.length === 0 && <p className="meta">Belum ada berita.</p>}
+              {lainnya.map((b, k) => {
+                const c = sampul(b);
+                return (
                 <article key={b.slug} id={b.slug} className={`news ${k === 0 ? "news--wide" : ""}`}>
-                  <a href={`#${b.slug}`} className={`news__img cover-${b.tema % 6}`}>
+                  <a href={`/berita/${b.slug}`} className={`news__img ${c.className}`} style={c.style}>
                     <div className="slide__pattern" />
                     <span className="badge">{b.kategori}</span>
                   </a>
                   <div className="news__body">
-                    <h3><a href={`#${b.slug}`}>{b.judul}</a></h3>
+                    <h3><a href={`/berita/${b.slug}`}>{b.judul}</a></h3>
                     <p>{b.ringkasan}</p>
                     <span className="meta">{b.tanggal} · {b.penulis}</span>
                   </div>
                 </article>
-              ))}
+                );
+              })}
             </div>
           </div>
 
           <aside className="sidebar">
             <JadwalSalat />
             <div className="card">
-              <h3 className="card__title">Terpopuler</h3>
+              <h3 className="card__title">Baca Juga</h3>
               <ol className="popular">
-                {TERPOPULER.map((t, k) => (
-                  <li key={t}><span>{String(k + 1).padStart(2, "0")}</span><a href="#">{t}</a></li>
+                {terpopuler.map((b, k) => (
+                  <li key={b.slug}><span>{String(k + 1).padStart(2, "0")}</span><a href={`/berita/${b.slug}`}>{b.judul}</a></li>
                 ))}
               </ol>
             </div>
@@ -143,11 +156,12 @@ export default async function Beranda() {
           <div>
             <div className="sec-head">
               <h2>Agenda Terdekat</h2>
-              <a href="#">Kalender →</a>
+              <span />
             </div>
             <div className="agenda">
-              {AGENDA.map((a) => (
-                <div key={a.judul} className="agenda__item">
+              {agenda.length === 0 && <p className="meta">Belum ada agenda terdekat.</p>}
+              {agenda.map((a) => (
+                <div key={`${a.judul}-${a.tgl}-${a.bln}`} className="agenda__item">
                   <div className="agenda__date"><strong>{a.tgl}</strong><span>{a.bln}</span></div>
                   <div>
                     <h3>{a.judul}</h3>
@@ -160,17 +174,34 @@ export default async function Beranda() {
           <div id="galeri">
             <div className="sec-head">
               <h2>Video &amp; Galeri</h2>
-              <a href="#">YouTube →</a>
+              {atur.youtube ? <a href={atur.youtube} target="_blank" rel="noopener">YouTube →</a> : <span />}
             </div>
-            <div className="video cover-0">
-              <div className="slide__pattern" />
-              <button className="video__play" aria-label="Putar video">▶</button>
-              <div className="video__cap">Dokumentasi Pengajian Akbar PC LDII Klojen 2026</div>
-            </div>
+            {video ? (
+              <div className="video">
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${video}`}
+                  title={atur.video_judul || "Video PC LDII Klojen"}
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  loading="lazy"
+                />
+              </div>
+            ) : (
+              <div className="video cover-0">
+                <div className="slide__pattern" />
+                <span className="video__play" aria-hidden>▶</span>
+                <div className="video__cap">{atur.video_judul}</div>
+              </div>
+            )}
             <div className="gallery">
-              {[1, 2, 3].map((k) => (
-                <div key={k} className={`gallery__item cover-${k + 1}`}><div className="slide__pattern" /></div>
-              ))}
+              {galeri.length
+                ? galeri.map((g) => (
+                    <a key={g.id} href={g.gambar} target="_blank" rel="noopener" className="gallery__item has-img"
+                      style={{ backgroundImage: `url("${encodeURI(g.gambar)}")` }} title={g.judul} aria-label={g.judul || "Foto galeri"} />
+                  ))
+                : [1, 2, 3].map((k) => (
+                    <div key={k} className={`gallery__item cover-${k + 1}`}><div className="slide__pattern" /></div>
+                  ))}
             </div>
           </div>
         </section>
