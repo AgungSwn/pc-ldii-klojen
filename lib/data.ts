@@ -75,7 +75,7 @@ export const MENU = [
       { label: "Seputar LDII", href: "/berita?kategori=Seputar LDII" },
     ],
   },
-  { label: "Baca Quran", href: "/quran" },
+  { label: "Al-Qur'an", href: "/quran" },
   { label: "Agenda", href: "/#agenda" },
   { label: "Galeri", href: "/#galeri" },
   {

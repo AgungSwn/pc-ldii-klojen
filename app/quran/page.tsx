@@ -5,7 +5,7 @@ import QuranApp from "@/components/quran/QuranApp";
 import "./quran.css";
 
 export const metadata: Metadata = {
-  title: "Baca Al-Qur'an — PC LDII Klojen Kota Malang",
+  title: "Al-Qur'an — PC LDII Klojen Kota Malang",
   description: "Al-Qur'an digital: 114 surah, teks Arab, latin dan terjemahan Indonesia, tampilan per ayat atau mushaf, tandai akhir baca dan target baca.",
 };
 

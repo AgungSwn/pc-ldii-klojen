@@ -56,7 +56,7 @@ export function mulaiQuran(root: HTMLElement): () => void {
 
   // ---------- Daftar surah ----------
   function renderHome(q = '') {
-    nav.hidden = true; $('#qHome').hidden = true; document.title = "Baca Al-Qur'an — PC LDII Klojen";
+    nav.hidden = true; $('#qHome').hidden = true; document.title = "Al-Qur'an — PC LDII Klojen";
     const k = q.toLowerCase().replace(/[^a-z0-9]/g, '');
     const rows = list.filter((s) => !k || (s.namaLatin + s.arti + s.nomor).toLowerCase().replace(/[^a-z0-9]/g, '').includes(k));
     app.innerHTML = `<section class="hero"><h1>Al-Qur'an Digital</h1><p>PC LDII Klojen Kota Malang</p>

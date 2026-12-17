@@ -36,7 +36,7 @@ export default async function Footer() {
           <h4>Layanan</h4>
           <a href="/#jadwal">Jadwal Salat</a>
           <a href="/berita">Berita</a>
-          <a href="/quran">Baca Quran</a>
+          <a href="/quran">Al-Qur'an</a>
           <a href="#">Kebijakan Privasi</a>
         </div>
         <div>
