@@ -40,7 +40,7 @@ section { margin-top: 56px; }
 .header--scrolled { box-shadow: 0 6px 24px rgba(0,0,0,.18); }
 .header__inner { display: flex; align-items: center; gap: 28px; height: 76px; }
 .logo { display: flex; align-items: center; gap: 12px; color: #fff; flex-shrink: 0; }
-.logo__img { width: 52px; height: 52px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(201,162,75,.55); flex-shrink: 0; }
+.logo__img { width: 52px; height: 52px; object-fit: contain; flex-shrink: 0; filter: drop-shadow(0 1px 2px rgba(0,0,0,.25)); }
 .logo__text { display: flex; flex-direction: column; line-height: 1.15; }
 .logo__text strong { font-size: 19px; font-weight: 700; letter-spacing: .2px; }
 .logo__text small { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-soft); font-weight: 500; }
