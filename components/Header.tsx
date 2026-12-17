@@ -63,7 +63,7 @@ export default function Header() {
                   </div>
                 </div>
               ) : (
-                <a className="nav__link" href={m.href} key={m.label}>{m.label}</a>
+                <a className={`nav__link${m.href === "/quran" ? " nav__link--sorot" : ""}`} href={m.href} key={m.label}>{m.label}</a>
               )
             )}
           </nav>
@@ -99,7 +99,7 @@ export default function Header() {
                 </div>
               </div>
             ) : (
-              <a key={m.label} className="drawer__link" href={m.href} onClick={() => setBuka(false)}>{m.label}</a>
+              <a key={m.label} className={`drawer__link${m.href === "/quran" ? " drawer__link--sorot" : ""}`} href={m.href} onClick={() => setBuka(false)}>{m.label}</a>
             )
           )}
         </aside>
