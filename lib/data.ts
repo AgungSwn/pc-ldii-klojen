@@ -6,6 +6,24 @@ export type Berita = {
   tanggal: string;
   penulis: string;
   tema: number; // indeks warna sampul
+  isi?: string;
+  gambar?: string | null; // URL gambar sampul (opsional)
+  tanggalIso?: string;
+};
+
+export type Agenda = { id?: number; tgl: string; bln: string; judul: string; tempat: string; jam: string };
+export type Galeri = { id: number; judul: string; gambar: string };
+export type Pengaturan = {
+  alamat: string;
+  telepon: string;
+  email: string;
+  whatsapp: string;
+  instagram: string;
+  youtube: string;
+  facebook: string;
+  tiktok: string;
+  video_url: string;
+  video_judul: string;
 };
 
 export const SITE = {
@@ -15,6 +33,20 @@ export const SITE = {
   alamat: "Kecamatan Klojen, Kota Malang, Jawa Timur",
   telepon: "(0341) 000-000",
   email: "sekretariat@ldiiklojen.or.id",
+};
+
+/** Nilai awal data kontak & sosial media (bisa diubah di /admin/pengaturan) */
+export const PENGATURAN_AWAL: Pengaturan = {
+  alamat: SITE.alamat,
+  telepon: SITE.telepon,
+  email: SITE.email,
+  whatsapp: "",
+  instagram: "",
+  youtube: "",
+  facebook: "",
+  tiktok: "",
+  video_url: "",
+  video_judul: "Dokumentasi Pengajian Akbar PC LDII Klojen 2026",
 };
 
 export const MENU = [
@@ -35,12 +67,12 @@ export const MENU = [
     label: "Rubrik",
     href: "#",
     anak: [
-      { label: "Kegiatan", href: "/#berita" },
-      { label: "Pendidikan", href: "/#berita" },
-      { label: "Kesehatan", href: "/#berita" },
-      { label: "Nasehat", href: "/#berita" },
-      { label: "Opini", href: "/#berita" },
-      { label: "Seputar LDII", href: "/#berita" },
+      { label: "Kegiatan", href: "/berita?kategori=Kegiatan" },
+      { label: "Pendidikan", href: "/berita?kategori=Pendidikan" },
+      { label: "Kesehatan", href: "/berita?kategori=Kesehatan" },
+      { label: "Nasehat", href: "/berita?kategori=Nasehat" },
+      { label: "Opini", href: "/berita?kategori=Opini" },
+      { label: "Seputar LDII", href: "/berita?kategori=Seputar LDII" },
     ],
   },
   { label: "Baca Quran", href: "/quran" },
@@ -138,7 +170,7 @@ export const TERPOPULER = [
   "Lomba Cerdas Cermat Al-Qur'an Antar PAC Resmi Dibuka",
 ];
 
-export const AGENDA = [
+export const AGENDA: Agenda[] = [
   { tgl: "21", bln: "Des", judul: "Pengajian Gabungan PAC", tempat: "Masjid Baitul Makmur", jam: "19.30 WIB" },
   { tgl: "27", bln: "Des", judul: "Musyawarah Pengurus PC", tempat: "Sekretariat PC LDII Klojen", jam: "09.00 WIB" },
   { tgl: "03", bln: "Jan", judul: "Senam Sehat & Bazar UMKM", tempat: "Alun-Alun Merdeka Malang", jam: "06.00 WIB" },

@@ -306,3 +306,36 @@ section { margin-top: 56px; }
   .agenda-wrap { grid-template-columns: 1fr; margin-bottom: 48px; }
   .footer__grid { grid-template-columns: 1fr; gap: 28px; }
 }
+
+/* ---------- Sampul bergambar ---------- */
+.has-img { background-size: cover; background-position: center; background-color: var(--green-900); }
+.has-img > .slide__pattern { display: none; }
+a.gallery__item { display: block; transition: transform .25s; }
+a.gallery__item:hover { transform: scale(1.03); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- Halaman berita ---------- */
+.page-head { margin-top: 0 !important; background: var(--green-900); color: #fff; padding: 40px 0 34px; border-bottom: 4px solid var(--gold); }
+.page-head h1 { font-size: 30px; line-height: 1.25; font-weight: 700; }
+.page-head p { color: #cfe0d8; margin-top: 6px; }
+.crumb { font-size: 13px; color: var(--gold-soft); margin-bottom: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+.crumb a:hover { text-decoration: underline; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 24px 0 4px; }
+.chips a { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 13.5px; font-weight: 500; }
+.chips a.on, .chips a:hover { background: var(--green-800); border-color: var(--green-800); color: #fff; }
+.list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 24px 0 60px; }
+.artikel-wrap { display: grid; grid-template-columns: 1fr 340px; gap: 32px; margin: 32px auto 60px; }
+.artikel__cover { position: relative; aspect-ratio: 16/9; border-radius: var(--radius); overflow: hidden; margin-bottom: 26px; }
+.artikel__lead { font-size: 18px; color: var(--green-800); font-weight: 500; margin-bottom: 18px; line-height: 1.6; }
+.artikel__isi p { font-size: 16.5px; line-height: 1.85; margin-bottom: 18px; color: var(--ink); white-space: pre-line; }
+.artikel__meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 12px; font-size: 14px; color: #cfe0d8; }
+@media (max-width: 1080px) {
+  .list-grid { grid-template-columns: repeat(2, 1fr); }
+  .artikel-wrap { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .page-head { padding: 28px 0 24px; }
+  .page-head h1 { font-size: 23px; }
+  .list-grid { grid-template-columns: 1fr; }
+  .artikel__isi p { font-size: 16px; }
+}
