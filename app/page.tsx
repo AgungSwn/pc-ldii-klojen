@@ -3,6 +3,8 @@ import HeroSlider from "@/components/HeroSlider";
 import JadwalSalat from "@/components/JadwalSalat";
 import Footer from "@/components/Footer";
 import Ikon from "@/components/Ikon";
+import HadisHarian from "@/components/HadisHarian";
+import { indeksHarian } from "@/lib/hadis";
 import { getAgenda, getBerita, getGaleri, getPengaturan } from "@/lib/db";
 import { PROGRAM, STATISTIK } from "@/lib/data";
 import { idYoutube, sampul } from "@/lib/sampul";
@@ -69,6 +71,8 @@ export default async function Beranda() {
             </a>
           ))}
         </section>
+
+        <HadisHarian awal={indeksHarian()} />
 
         <section className="container main-grid" id="berita">
           <div>
