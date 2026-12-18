@@ -361,3 +361,25 @@ a.gallery__item:hover { transform: scale(1.03); }
   .pengurus__grid { grid-template-columns: 1fr; gap: 16px; }
   .pengurus__nama { font-size: 17px; }
 }
+
+/* ---------- Hadis harian ---------- */
+@font-face { font-family: "LPMQ Isep Misbah"; src: local("LPMQ Isep Misbah"), url("/fonts/LPMQ-IsepMisbah.ttf") format("truetype"); font-display: swap; }
+.hadis { margin-top: 24px; background: var(--green-900); color: #fff; border-radius: var(--radius); padding: 28px 32px; position: relative; overflow: hidden; box-shadow: var(--shadow); }
+.hadis::before { content: ""; position: absolute; left: -50px; bottom: -60px; width: 200px; height: 200px; border-radius: 50%; border: 28px solid rgba(201,162,75,.10); }
+.hadis::after { content: "\201D"; position: absolute; right: 24px; top: -18px; font-size: 160px; line-height: 1; color: rgba(201,162,75,.16); font-family: Georgia, serif; }
+.hadis > * { position: relative; }
+.hadis__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 14px; z-index: 1; }
+.hadis__head .eyebrow { color: var(--gold-soft); }
+.hadis__head h2 { font-size: 20px; font-weight: 700; margin-top: 2px; }
+.hadis__btn { flex-shrink: 0; font-size: 13px; font-weight: 500; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(232,214,166,.45); color: var(--gold-soft); transition: .2s; }
+.hadis__btn:hover { background: var(--gold); border-color: var(--gold); color: var(--green-950); }
+.hadis__arab { font-family: "LPMQ Isep Misbah", "Amiri", "Traditional Arabic", serif; direction: rtl; text-align: right; font-size: 28px; line-height: 2.1; color: #fff; margin-bottom: 12px; }
+.hadis__arti { font-size: 15.5px; font-style: italic; color: #d6e5de; line-height: 1.7; }
+.hadis__sumber { margin-top: 12px; font-size: 13px; color: #a9c4b8; }
+.hadis__sumber strong { color: var(--gold-soft); font-weight: 500; }
+@media (max-width: 720px) {
+  .hadis { padding: 22px 18px; }
+  .hadis__arab { font-size: 22px; line-height: 2; }
+  .hadis__arti { font-size: 14.5px; }
+  .hadis__head h2 { font-size: 17px; }
+}
