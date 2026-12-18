@@ -114,6 +114,8 @@ section { margin-top: 56px; }
 .slide { position: absolute; inset: 0; opacity: 0; transition: opacity .8s ease; display: flex; align-items: flex-end; }
 .slide--on { opacity: 1; z-index: 1; }
 .slide::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(4,35,26,.85)); }
+.slide.has-img::after { background: linear-gradient(180deg, transparent 20%, rgba(4,35,26,.6) 50%, rgba(4,35,26,.94)); }
+.slide.has-img .slide__body h2, .slide.has-img .slide__body p { text-shadow: 0 2px 8px rgba(0,0,0,.45); }
 .slide__body { position: relative; z-index: 2; padding: 40px 40px 72px; color: #fff; max-width: 720px; }
 .slide--on .slide__body > * { animation: naik .7s ease both; }
 .slide--on .slide__body > *:nth-child(2) { animation-delay: .08s; }
@@ -308,7 +310,7 @@ section { margin-top: 56px; }
 }
 
 /* ---------- Sampul bergambar ---------- */
-.has-img { background-size: cover; background-position: center; background-color: var(--green-900); }
+.has-img { background-size: cover; background-position: center 30%; background-color: var(--green-900); }
 .has-img > .slide__pattern { display: none; }
 a.gallery__item { display: block; transition: transform .25s; }
 a.gallery__item:hover { transform: scale(1.03); }

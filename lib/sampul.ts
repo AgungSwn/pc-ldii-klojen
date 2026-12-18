@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 export function urlAman(u?: string | null): string | null {
   if (!u) return null;
   const s = u.trim();
-  if (s.startsWith("/api/gambar/") || /^https?:\/\//i.test(s)) return s;
+  if (s.startsWith("/api/gambar/") || s.startsWith("/foto/") || /^https?:\/\//i.test(s)) return s;
   return null;
 }
 
