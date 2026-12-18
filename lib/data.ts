@@ -57,7 +57,7 @@ export const MENU = [
     anak: [
       { label: "Tentang PC LDII Klojen", href: "/#tentang" },
       { label: "Visi & Misi", href: "/#tentang" },
-      { label: "Susunan Pengurus", href: "#" },
+      { label: "Susunan Pengurus", href: "/pengurus" },
       { label: "8 Pokok Pikiran LDII", href: "/#program" },
       { label: "PAC & Majelis Taklim", href: "#" },
       { label: "Kontak", href: "/#kontak" },
@@ -223,4 +223,13 @@ export const STATISTIK = [
   { angka: "25+", label: "Masjid & Musala" },
   { angka: "40+", label: "Majelis Taklim" },
   { angka: "3.000+", label: "Jamaah & Warga" },
+];
+
+export const PENGURUS = [
+  { jabatan: "Ketua PC", nama: "Agung Setiawan" },
+  { jabatan: "Wakil Ketua", nama: "Habib" },
+  { jabatan: "Sekretaris", nama: "Sugeng Widiyanto" },
+  { jabatan: "Wakil Sekretaris", nama: "Ardafa Rizqo Ubaidillah" },
+  { jabatan: "Bendahara", nama: "Topan Hariyudi" },
+  { jabatan: "Wakil Bendahara", nama: "Imam Dosoyono" },
 ];
