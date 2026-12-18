@@ -91,6 +91,36 @@ export const MENU = [
 
 export const BERITA: Berita[] = [
   {
+    slug: "ketua-dpd-ldii-kota-malang-bersama-walikota-wahyu-hidayat",
+    judul: "Ketua DPD LDII Kota Malang Sugianto Hadi Bersama Walikota Wahyu Hidayat, Perkuat Sinergi Membangun Kota Malang",
+    ringkasan:
+      "Ketua DPD LDII Kota Malang, Sugianto Hadi, tampak akrab bersama Walikota Malang, Wahyu Hidayat, dalam sebuah acara. Kebersamaan ini menegaskan komitmen LDII untuk terus bersinergi dengan pemerintah daerah.",
+    kategori: "Seputar LDII",
+    tanggal: "17 Desember 2026",
+    penulis: "Humas PC LDII Klojen",
+    tema: 0,
+    gambar: "/foto/ketua-dpd-walikota-malang.jpg",
+    isi: `Ketua Dewan Pimpinan Daerah (DPD) Lembaga Dakwah Islam Indonesia (LDII) Kota Malang, Sugianto Hadi, tampak akrab bersama Walikota Malang, Wahyu Hidayat, dalam sebuah acara yang digelar di Kota Malang. Keduanya terlihat berbincang hangat dan berfoto bersama di sela-sela kegiatan yang juga dihadiri unsur TNI, tokoh masyarakat, serta berbagai elemen warga Kota Malang.
+
+Mengenakan jas hijau khas LDII dan kopiah hitam, Sugianto Hadi hadir mewakili keluarga besar LDII Kota Malang. Sementara itu, Walikota Wahyu Hidayat tampil dengan setelan jas gelap lengkap dengan lencana pemerintahan. Senyum lebar keduanya menggambarkan suasana kebersamaan yang cair dan penuh keakraban antara organisasi kemasyarakatan dan pemerintah daerah.
+
+Kehadiran Ketua DPD LDII Kota Malang dalam acara tersebut bukan sekadar seremoni. Bagi LDII, menghadiri undangan dan kegiatan yang diselenggarakan pemerintah maupun unsur TNI-Polri merupakan wujud nyata komitmen organisasi untuk selalu hadir, mendukung, dan bersinergi dalam pembangunan daerah. LDII memandang bahwa kemajuan Kota Malang hanya dapat diwujudkan melalui kerja sama yang erat antara pemerintah, aparat, dan seluruh komponen masyarakat.
+
+Sinergi tersebut sejalan dengan semangat LDII sebagai organisasi kemasyarakatan Islam yang berasaskan Pancasila. Selama ini LDII konsisten mendorong warganya untuk menjadi pribadi yang religius sekaligus nasionalis, taat beribadah, menjunjung tinggi akhlakul karimah, serta cinta tanah air. Nilai-nilai inilah yang terus ditanamkan melalui pengajian rutin, pembinaan generasi penerus, dan berbagai kegiatan sosial kemasyarakatan di seluruh wilayah Kota Malang.
+
+Dalam berbagai kesempatan, LDII juga menegaskan dukungannya terhadap program-program Pemerintah Kota Malang. Dukungan itu diwujudkan melalui delapan bidang pengabdian LDII untuk bangsa, antara lain wawasan kebangsaan, dakwah dan keagamaan, pendidikan karakter, ekonomi syariah, kesehatan, lingkungan hidup, teknologi digital, serta ketahanan pangan dan energi. Program-program tersebut diharapkan dapat ikut berkontribusi dalam mewujudkan Kota Malang yang maju, religius, dan sejahtera.
+
+Kebersamaan antara Ketua DPD LDII Kota Malang dan Walikota Malang ini juga disambut positif oleh jajaran Pimpinan Cabang (PC) LDII Kecamatan Klojen. Sebagai bagian dari keluarga besar LDII Kota Malang, PC LDII Klojen berkomitmen untuk meneruskan semangat sinergi tersebut hingga ke tingkat kecamatan dan kelurahan. Hubungan baik dengan pemerintah kecamatan, kelurahan, serta Forum Koordinasi Pimpinan Kecamatan (Forkopimcam) Klojen akan terus dijaga dan ditingkatkan.
+
+Di tingkat akar rumput, warga LDII Klojen selama ini aktif terlibat dalam kegiatan kerja bakti, penghijauan, layanan kesehatan bagi lansia, hingga pelatihan UMKM. Seluruh kegiatan itu merupakan bentuk pengabdian nyata warga LDII kepada masyarakat sekaligus dukungan terhadap program pembangunan yang dicanangkan pemerintah daerah.
+
+Selain itu, PC LDII Klojen juga terus memperkuat peran generasi muda. Melalui pembinaan remaja dan generasi penerus, para pemuda dibekali ilmu agama, pendidikan karakter, serta keterampilan yang dibutuhkan di era digital. Harapannya, mereka tumbuh menjadi generasi profesional religius yang siap berkontribusi bagi kemajuan Kota Malang di masa depan.
+
+Momentum kebersamaan ini diharapkan menjadi penyemangat bagi seluruh pengurus dan warga LDII di Kota Malang, khususnya di Kecamatan Klojen, untuk terus berkiprah dan memberikan manfaat bagi lingkungan sekitar. Dengan semangat ukhuwah, kerukunan, dan gotong royong, LDII siap menjadi mitra strategis pemerintah dalam membangun Kota Malang yang aman, damai, dan bermartabat.
+
+Semoga sinergi yang telah terjalin dengan baik antara LDII dan Pemerintah Kota Malang dapat terus terpelihara dan membawa keberkahan bagi seluruh warga Kota Malang. Aamiin.`,
+  },
+  {
     slug: "pengajian-akbar-akhir-tahun",
     judul: "Pengajian Akbar Akhir Tahun PC LDII Klojen Teguhkan Ukhuwah Warga Kota Malang",
     ringkasan:
