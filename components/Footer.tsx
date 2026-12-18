@@ -28,7 +28,7 @@ export default async function Footer() {
         <div>
           <h4>Organisasi</h4>
           <a href="/#tentang">Tentang Kami</a>
-          <a href="#">Susunan Pengurus</a>
+          <a href="/pengurus">Susunan Pengurus</a>
           <a href="/#program">8 Pokok Pikiran</a>
           <a href="#">PAC &amp; Majelis Taklim</a>
         </div>
